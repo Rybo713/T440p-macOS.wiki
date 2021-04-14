@@ -15,12 +15,12 @@
 - Graphics Acceleration
 - Audio (Audio Jack & Speaker)
 - Volume and Brightness Control
-- SD Card Reader
 - DVD Reader
 - HDD Reader in replacement of DVD Reader
 
 ### What Doesn't Work
 - VGA
+- SD Card Reader
 - Intel Bluetooth
 
 ## For Broadcom Wifi Setup
@@ -41,9 +41,9 @@
 - Graphics Acceleration
 - Audio (Audio Jack & Speaker)
 - Volume and Brightness Control
-- SD Card Reader
 - DVD Reader
 - HDD Reader in replacement of DVD Reader
 
 ### What Doesn't Work
+- SD Card Reader
 - VGA
